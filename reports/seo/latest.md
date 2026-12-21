@@ -1,84 +1,81 @@
-# Rapport SEO Dalia Provence — 2026-12-14
+# Rapport SEO Dalia Provence — 2026-12-21
 
 _Genere automatiquement (API Google directes, sans Supermetrics). Site : https://daliaprovence.vercel.app_
 
 ## Search Console
 
-### 7 derniers jours (2026-12-05 → 2026-12-11)
+### 7 derniers jours (2026-12-12 → 2026-12-18)
 
-- Clics : **1**
-- Impressions : **47**
-- CTR moyen : **2.13 %**
-- Position moyenne : **52.8**
+- Clics : **0**
+- Impressions : **46**
+- CTR moyen : **0.00 %**
+- Position moyenne : **55.4**
 
 **Top requêtes :**
 
 | Requête | Clics | Impressions | Position |
 |---|---:|---:|---:|
-| débroussaillage 83 | 0 | 12 | 84.7 |
-| débroussaillage fréjus | 0 | 8 | 58.8 |
-| débroussaillage manuel 83 | 0 | 2 | 73.0 |
+| debroussaillage fréjus | 0 | 1 | 87.0 |
+| débroussaillage 83 | 0 | 10 | 83.0 |
+| débroussaillage fréjus | 0 | 8 | 63.8 |
+| débroussaillement fréjus | 0 | 2 | 19.0 |
+
+**Top pages :**
+
+| Page | Clics | Impressions | Position |
+|---|---:|---:|---:|
+| / | 0 | 2 | 2.5 |
+| /debroussaillage/frejus | 0 | 22 | 67.1 |
+| /debroussaillage/ginasservis | 0 | 4 | 52.8 |
+| /debroussaillage/sollies-pont | 0 | 1 | 81.0 |
+| /elagage/gareoult | 0 | 8 | 54.3 |
+| /elagage/le-beausset | 0 | 1 | 12.0 |
+| /elagage/sollies-pont | 0 | 6 | 46.7 |
+| /elagage/sollies-toucas | 0 | 1 | 27.0 |
+| /elagage/toulon | 0 | 1 | 20.0 |
+
+### 28 derniers jours (2026-11-21 → 2026-12-18)
+
+- Clics : **1**
+- Impressions : **198**
+- CTR moyen : **0.51 %**
+- Position moyenne : **58.9**
+
+**Top requêtes :**
+
+| Requête | Clics | Impressions | Position |
+|---|---:|---:|---:|
+| curage ginasservis | 0 | 2 | 79.5 |
+| debroussaillage fréjus | 0 | 2 | 87.0 |
+| debroussaillement frejus | 0 | 1 | 83.0 |
+| débroussaillage 83 | 0 | 49 | 83.3 |
+| débroussaillage fréjus | 0 | 36 | 60.9 |
+| débroussaillage manuel 83 | 0 | 30 | 80.3 |
 | débroussaillage mécanique 83 | 0 | 1 | 65.0 |
-| entreprise debroussaillage frejus | 0 | 1 | 78.0 |
+| débroussaillement fréjus | 0 | 2 | 19.0 |
+| entreprise debroussaillage frejus | 0 | 2 | 74.5 |
 | fj dalia | 0 | 1 | 4.0 |
 
 **Top pages :**
 
 | Page | Clics | Impressions | Position |
 |---|---:|---:|---:|
-| / | 1 | 8 | 12.3 |
-| /debroussaillage/cabasse | 0 | 1 | 6.0 |
-| /debroussaillage/frejus | 0 | 9 | 60.9 |
-| /debroussaillage/gonfaron | 0 | 1 | 65.0 |
-| /debroussaillage/la-bastide | 0 | 1 | 9.0 |
-| /debroussaillage/la-garde-freinet | 0 | 3 | 53.0 |
-| /debroussaillage/la-verdiere | 0 | 1 | 8.0 |
-| /debroussaillage/les-adrets-de-l-esterel | 0 | 1 | 70.0 |
-| /debroussaillage/pierrefeu-du-var | 0 | 12 | 84.7 |
-| /debroussaillage/sillans-la-cascade | 0 | 1 | 8.0 |
-
-### 28 derniers jours (2026-11-14 → 2026-12-11)
-
-- Clics : **1**
-- Impressions : **214**
-- CTR moyen : **0.47 %**
-- Position moyenne : **54.7**
-
-**Top requêtes :**
-
-| Requête | Clics | Impressions | Position |
-|---|---:|---:|---:|
-| curage ginasservis | 0 | 3 | 75.3 |
-| dalia house | 0 | 2 | 18.0 |
-| debroussaillage fréjus | 0 | 1 | 87.0 |
-| debroussaillage gareoult | 0 | 5 | 6.6 |
-| debroussaillement frejus | 0 | 1 | 83.0 |
-| débroussaillage 83 | 0 | 50 | 83.6 |
-| débroussaillage fréjus | 0 | 31 | 60.0 |
-| débroussaillage manuel 83 | 0 | 41 | 76.7 |
-| débroussaillage mécanique 83 | 0 | 7 | 60.4 |
-| entreprise debroussaillage frejus | 0 | 2 | 74.5 |
-
-**Top pages :**
-
-| Page | Clics | Impressions | Position |
-|---|---:|---:|---:|
-| / | 1 | 31 | 11.1 |
-| /debroussaillage/bagnols-en-foret | 0 | 6 | 51.0 |
-| /debroussaillage/barjols | 0 | 6 | 15.5 |
+| / | 1 | 21 | 13.6 |
 | /debroussaillage/besse-sur-issole | 0 | 1 | 6.0 |
 | /debroussaillage/cabasse | 0 | 1 | 6.0 |
 | /debroussaillage/cuers | 0 | 1 | 10.0 |
-| /debroussaillage/frejus | 0 | 40 | 65.8 |
-| /debroussaillage/ginasservis | 0 | 7 | 45.9 |
-| /debroussaillage/gonfaron | 0 | 15 | 66.3 |
+| /debroussaillage/frejus | 0 | 59 | 66.7 |
+| /debroussaillage/ginasservis | 0 | 6 | 61.7 |
+| /debroussaillage/gonfaron | 0 | 4 | 65.5 |
 | /debroussaillage/la-bastide | 0 | 1 | 9.0 |
+| /debroussaillage/la-garde-freinet | 0 | 30 | 75.0 |
+| /debroussaillage/la-verdiere | 0 | 1 | 8.0 |
 
 ### Indexation (échantillon hebdomadaire)
 
 _Échantillon tournant de 31 URLs (les 5 pages services + une rotation des pages ville, ~1 fois toutes les 30 semaines pour couvrir les 735 pages ville×service)._
 
-⚠️ **29/31** URLs de l'échantillon ne sont pas indexées ou en erreur :
+⚠️ **28/31** URLs de l'échantillon ne sont pas indexées ou en erreur :
 
 | URL | Verdict | Détail |
 |---|---|---|
@@ -88,70 +85,79 @@ _Échantillon tournant de 31 URLs (les 5 pages services + une rotation des pages
 | /terrassement | NEUTRAL | URL is unknown to Google |
 | /nettoyage-toiture | NEUTRAL | Crawled - currently not indexed |
 | /restanques | NEUTRAL | URL is unknown to Google |
-| /nettoyage-toiture/regusse | NEUTRAL | Crawled - currently not indexed |
-| /nettoyage-toiture/le-revest-les-eaux | NEUTRAL | Crawled - currently not indexed |
-| /nettoyage-toiture/riboux | NEUTRAL | Crawled - currently not indexed |
-| /nettoyage-toiture/rocbaron | NEUTRAL | Crawled - currently not indexed |
-| /nettoyage-toiture/roquebrune-sur-argens | NEUTRAL | URL is unknown to Google |
-| /nettoyage-toiture/la-roquebrussanne | NEUTRAL | Crawled - currently not indexed |
-| /nettoyage-toiture/la-roque-esclapon | NEUTRAL | URL is unknown to Google |
-| /nettoyage-toiture/rougiers | NEUTRAL | URL is unknown to Google |
-| /nettoyage-toiture/saint-antonin-du-var | NEUTRAL | Crawled - currently not indexed |
-| /nettoyage-toiture/saint-cyr-sur-mer | NEUTRAL | URL is unknown to Google |
-| /nettoyage-toiture/saint-martin-de-pallieres | NEUTRAL | Crawled - currently not indexed |
-| /nettoyage-toiture/sainte-maxime | NEUTRAL | URL is unknown to Google |
-| /nettoyage-toiture/saint-maximin-la-sainte-baume | NEUTRAL | Crawled - currently not indexed |
-| /nettoyage-toiture/saint-paul-en-foret | NEUTRAL | Crawled - currently not indexed |
-| /nettoyage-toiture/saint-raphael | NEUTRAL | URL is unknown to Google |
-| /nettoyage-toiture/saint-tropez | NEUTRAL | Crawled - currently not indexed |
-| /nettoyage-toiture/saint-zacharie | NEUTRAL | URL is unknown to Google |
-| /nettoyage-toiture/salernes | NEUTRAL | Crawled - currently not indexed |
-| /nettoyage-toiture/les-salles-sur-verdon | NEUTRAL | Crawled - currently not indexed |
-| /nettoyage-toiture/sanary-sur-mer | NEUTRAL | URL is unknown to Google |
-| /nettoyage-toiture/seillans | NEUTRAL | Crawled - currently not indexed |
-| /nettoyage-toiture/seillons-source-d-argens | NEUTRAL | Crawled - currently not indexed |
-| /nettoyage-toiture/la-seyne-sur-mer | NEUTRAL | Crawled - currently not indexed |
+| /nettoyage-toiture/signes | NEUTRAL | URL is unknown to Google |
+| /nettoyage-toiture/sillans-la-cascade | NEUTRAL | URL is unknown to Google |
+| /nettoyage-toiture/six-fours-les-plages | NEUTRAL | URL is unknown to Google |
+| /nettoyage-toiture/sollies-pont | NEUTRAL | URL is unknown to Google |
+| /nettoyage-toiture/sollies-toucas | NEUTRAL | Crawled - currently not indexed |
+| /nettoyage-toiture/sollies-ville | NEUTRAL | URL is unknown to Google |
+| /nettoyage-toiture/tanneron | NEUTRAL | Crawled - currently not indexed |
+| /nettoyage-toiture/tavernes | NEUTRAL | URL is unknown to Google |
+| /nettoyage-toiture/le-thoronet | NEUTRAL | URL is unknown to Google |
+| /nettoyage-toiture/toulon | NEUTRAL | URL is unknown to Google |
+| /nettoyage-toiture/tourrettes | NEUTRAL | URL is unknown to Google |
+| /nettoyage-toiture/tourtour | NEUTRAL | URL is unknown to Google |
+| /nettoyage-toiture/tourves | NEUTRAL | Crawled - currently not indexed |
+| /nettoyage-toiture/trans-en-provence | NEUTRAL | URL is unknown to Google |
+| /nettoyage-toiture/trigance | NEUTRAL | URL is unknown to Google |
+| /nettoyage-toiture/varages | NEUTRAL | URL is unknown to Google |
+| /nettoyage-toiture/la-verdiere | NEUTRAL | URL is unknown to Google |
+| /nettoyage-toiture/verignon | NEUTRAL | URL is unknown to Google |
+| /nettoyage-toiture/vidauban | NEUTRAL | URL is unknown to Google |
+| /nettoyage-toiture/villecroze | NEUTRAL | URL is unknown to Google |
+| /restanques/les-adrets-de-l-esterel | NEUTRAL | URL is unknown to Google |
+| /restanques/aiguines | NEUTRAL | URL is unknown to Google |
 
 ## Google Analytics (GA4)
 
 ### 7 derniers jours
 
-- Sessions : **0**
-- Utilisateurs actifs : **0**
-- Pages vues : **0**
-- Conversions (evenements marques "key event" dans GA4) : **0**
-
-**Canaux d'acquisition :**
-
-_(aucune donnée sur cette période)_
-
-**Top pages (par sessions) :**
-
-_(aucune donnée sur cette période)_
-
-**Top événements :**
-
-_(aucune donnée sur cette période)_
-
-### 28 derniers jours
-
-- Sessions : **10**
-- Utilisateurs actifs : **10**
-- Pages vues : **13**
+- Sessions : **6**
+- Utilisateurs actifs : **6**
+- Pages vues : **6**
 - Conversions (evenements marques "key event" dans GA4) : **0**
 
 **Canaux d'acquisition :**
 
 | Canal | Sessions |
 |---|---:|
-| Direct | 9 |
+| Direct | 6 |
+
+**Top pages (par sessions) :**
+
+| Page | Sessions | Vues |
+|---|---:|---:|
+| / | 6 | 6 |
+
+**Top événements :**
+
+| Événement | Nombre |
+|---|---:|
+| first_visit | 6 |
+| page_view | 6 |
+| session_start | 6 |
+| scroll | 3 |
+| user_engagement | 3 |
+
+### 28 derniers jours
+
+- Sessions : **13**
+- Utilisateurs actifs : **13**
+- Pages vues : **16**
+- Conversions (evenements marques "key event" dans GA4) : **0**
+
+**Canaux d'acquisition :**
+
+| Canal | Sessions |
+|---|---:|
+| Direct | 12 |
 | Organic Search | 1 |
 
 **Top pages (par sessions) :**
 
 | Page | Sessions | Vues |
 |---|---:|---:|
-| / | 10 | 11 |
+| / | 13 | 14 |
 | /debroussaillage/chateauvert | 1 | 1 |
 | /merci | 1 | 1 |
 
@@ -159,11 +165,11 @@ _(aucune donnée sur cette période)_
 
 | Événement | Nombre |
 |---|---:|
-| page_view | 13 |
-| first_visit | 10 |
-| session_start | 10 |
-| scroll | 6 |
-| user_engagement | 6 |
+| page_view | 16 |
+| first_visit | 13 |
+| session_start | 13 |
+| user_engagement | 8 |
+| scroll | 7 |
 | form_start | 1 |
 
 ## Google My Business
